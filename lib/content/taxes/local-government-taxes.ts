@@ -63,19 +63,35 @@ export const localGovernmentTaxSections: LocalGovernmentSection[] = [
     },
   },
   {
-    id: "related-fees-and-taxpayer-support",
+    id: "declaration",
     title: {
-      en: "Related fees and taxpayer support",
-      fr: "Frais connexes et assistance aux contribuables",
-      rw: "Amahoro ajyanye n'ubufasha ku basora",
+      en: "Declaration",
+      fr: "Declaration",
+      rw: "Kumenyekanisha",
     },
   },
   {
-    id: "declaration-system",
+    id: "fees-levied-by-decentralized-entities",
     title: {
-      en: "Declaration system",
-      fr: "Systeme de declaration",
-      rw: "Uburyo bwo kumenyekanisha",
+      en: "Fees levied by decentralized entities",
+      fr: "Frais preleves par les entites decentralisees",
+      rw: "Amahoro y'inzego zegerejwe abaturage",
+    },
+  },
+  {
+    id: "penalties-and-fines",
+    title: {
+      en: "Penalties and Fines",
+      fr: "Penalites et amendes",
+      rw: "Ibihano n'amande",
+    },
+  },
+  {
+    id: "domestic-tax-centers",
+    title: {
+      en: "Domestic Tax Centres",
+      fr: "Centres des impots domestiques",
+      rw: "Ibigo by'imisoro y'imbere mu gihugu",
     },
   },
 ]

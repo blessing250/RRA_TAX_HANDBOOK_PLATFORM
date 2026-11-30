@@ -23,7 +23,6 @@ import { getLocalTaxDetailPage } from '@/lib/content/taxes/local-tax-details/ind
 import { centralGovernmentTaxSlugs, domesticTaxesPage } from '@/lib/content/taxes/domestic-taxes';
 import {
   localGovernmentTaxSections,
-  localGovernmentSupportSlugs,
   localGovernmentTaxSlugs,
   localGovernmentTaxesPage,
 } from '@/lib/content/taxes/local-government-taxes';
@@ -181,9 +180,40 @@ export default async function TaxTopicPage({
     const localTaxItems = localGovernmentTaxSlugs
       .map((itemSlug) => getLocalizedTopic(itemSlug, locale))
       .filter((item) => item !== undefined);
-    const localSupportItems = localGovernmentSupportSlugs
-      .map((itemSlug) => getLocalizedTopic(itemSlug, locale))
-      .filter((item) => item !== undefined);
+
+    const renderLocalDetail = (
+      detailSlug: string,
+      sectionIds: string[] = [],
+      includeIntro = true,
+    ): ReactNode => {
+      const detail = getLocalTaxDetailPage(detailSlug);
+
+      if (!detail) {
+        return null;
+      }
+
+      return (
+        <div className="space-y-5 text-sm leading-7 text-rra-black sm:text-base">
+          {includeIntro && (
+            <HandbookSection
+              paragraphs={localizedParagraphs(detail.intro, locale)}
+            />
+          )}
+          {detail.sections
+            .filter((section) => sectionIds.includes(section.id))
+            .map((section) => (
+              <section key={section.id} className="space-y-2">
+                <h3 className="font-semibold text-rra-black">
+                  {localizedText(section.title, locale)}
+                </h3>
+                <HandbookSection
+                  paragraphs={localizedParagraphs(section.content ?? {}, locale)}
+                />
+              </section>
+            ))}
+        </div>
+      );
+    };
 
     const localSectionContent: Record<string, ReactNode> = {
       'types-of-taxes-levied-by-decentralised-entities': (
@@ -214,48 +244,28 @@ export default async function TaxTopicPage({
           ]}
         />
       ),
-      'related-fees-and-taxpayer-support': (
-        <div className="scroll-mt-28 space-y-4 text-sm leading-7 text-rra-black sm:text-base">
-          <p>
-            {localizedText(
-              {
-                en: 'Use these pages for decentralized entity fees, penalties, and taxpayer support references:',
-                fr: "Utilisez ces pages pour les frais des entites decentralisees, les penalites et les references d'assistance aux contribuables :",
-                rw: "Koresha aya mapaji ku mahoro y'inzego zegerejwe abaturage, ibihano, n'ubufasha ku basora:",
-              },
-              locale,
-            )}
-          </p>
-          <ul className="list-disc space-y-1 pl-6">
-            {localSupportItems.map((item) => (
-              <li key={item.slug}>
-                <Link
-                  href={`/${locale}/taxes/${item.slug}`}
-                  className="text-rra-light-blue underline underline-offset-2 hover:text-rra-blue"
-                >
-                  {item.titleText}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ),
-      'declaration-system': (
+      declaration: (
         <HandbookSection
-          id="declaration-system"
+          id="declaration"
           paragraphs={[
-           `Taxpayers must declare taxes and fees levied by decentralised entities using the Rwanda Automated Local Government Taxes Management System, referred to as the LGT system. They can also use M-declaration.`,
-            `The LGT system has been designed with taxpayers in mind to make it as easy as possible to declare the required taxes and fees. The advantages of declaring online using the LGT system or using M-declaration are:`,
-            `<ul>
-            <li>  Declare taxes anytime, from anywhere.
-            <li>Avoid travel costs of visiting RRA offices.
-             <li> Avoid queuing times at RRA offices.
-                    </ul>`,
-
-
+            `Each of the Decentralised Entities Taxes listed above, and many of the Decentralised Entities fees, must be declared using the Local Government Taxes (LGT) system accessed <a href="https://localgov.rra.gov.rw/" target="_blank" rel="noopener noreferrer">here</a> or use M-declaration.`,
           ]}
         />
       ),
+      'fees-levied-by-decentralized-entities': renderLocalDetail(
+        'fees-levied-by-decentralized-entities',
+        [
+          'third-parties-that-collect-decentralised-entities-fees',
+          'declaration-and-payment',
+          'decentralized-entities-fees-and-rates',
+        ],
+      ),
+      'penalties-and-fines': renderLocalDetail(
+        'fees-levied-by-decentralized-entities',
+        ['penalties-and-fines'],
+        false,
+      ),
+      'domestic-tax-centers': renderLocalDetail('domestic-tax-centers'),
     };
 
     return (

@@ -12,8 +12,7 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
   },
   intro: {
     en: [
-         `Trading License Tax, also informally known as ‘patent’, is a tax levied on business activities carried out in defined boundaries of decentralized entities.`,
-          `The trading license can be declared and paid either annually or quarterly. `,
+       `The trading licence tax is paid by any person before starting a business within a district.`,
 
     ],
   },
@@ -23,17 +22,16 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
       title: { en: "Tax period", fr: "Periode fiscale", rw: "Igihe cy'umusoro" },
       content: {
         en: [
-                `The tax period for the trading licence tax starts on January 1st and end on December 31st. ` ,
-                `If taxable activities begin during a calendar year tax period, the taxpayer may pay Trading License Tax equivalent to the remaining months including the month in which the taxable activities began. Trading License Tax must be declared and paid before beginning the taxable activities.`,
+                `The trading license can be declared and paid either annually or quarterly. The tax period starts on January 1st and end on December 31st.` ,
+                `If taxable activities begin during a calendar year, the taxpayer may pay the Trading Licence Tax for the remaining months of the year, including the month in which the activities began.`,
                 `<blockquote>
             <strong>Example</strong>
                   <p>Ubumwe opens a small shop in Musanze in March 2024. The tax due for the full tax year for ‘other profit-oriented’ activities is FRW 120,000. However, as Ubumwe is only in business for ten out of the twelve months that year, his Trading License Tax due is:
                   FRW 120,000 * 10/12 = FRW 100,000</p>
                   </blockquote>`,
 
-                `If taxable activities end during a calendar year tax period, and the full rate Trading License Tax has been paid for the whole calendar year tax period, the taxpayer may be entitled to a refund, subject to an audit, equivalent to the remaining months excluding the month in which the taxable activities ended or changed.`,
-                `Similarly, if taxable activities change during a calendar year, the taxpayer may be entitled to a refund, or be required to pay additional tax, depending upon the nature of the change in taxable activities.`,
-                `However, taxpayers conducting regular seasonal or periodic activities must pay the full rate Trading License Tax for the whole calendar year tax period, even if the taxable activities do not occur throughout the whole calendar year tax period.`,
+                `If taxable activities end during a calendar year and the taxpayer has already paid the full Trading Licence Tax for the year, the taxpayer may be entitled to a refund, subject to an audit, for the remaining months of the year, excluding the month in which the activities ended or changed `,
+                `However, taxpayers conducting regular seasonal or periodic activities must pay the full Trading Licence Tax for the entire calendar year, even if the taxable activities do not take place throughout the year. `,
                 ],
       },
     },
@@ -42,8 +40,7 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
       title: { en: "Registration", fr: "Registration", rw: "Kwiyandikisha" },
       content: {
         en: [
-          ` Any person or business activities carried out in defined boundaries of decentralized entities in Rwanda is required to register for Trading License Tax. It is important to note that the Trading License Tax must be declared and paid regardless of whether the taxpayer actually makes a profit, as long as it is the intention to do so.`,
-           `It is illegal to conduct business activities of any kind without a Trading License Tax certificate.`,
+          `Once a business is registered through RDB, it is automatically registered for the Trading Licence Tax with RRA. `,
         ],
       },
     },
@@ -74,7 +71,7 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
       title: { en: "Trading license calculation", fr: "Calcul de la licence commerciale", rw: "Kubara icyangombwa cy'ubucuruzi" },
       content: {
         en: [
-          `The trading license tax is calculated based on the turnover that includes sales from the EBM system and other sales for the period of January to December of the previous year. For other business oriented activities whose turnover is below 2.000.000Frw and others which are not registered on income tax, the trading license is determined based on location (urban or rural).`,
+          `The trading license tax is calculated based on the turnover that includes sales from the EBM system and other sales for the period of January to December of the previous year. For other business oriented activities whose turnover is below Frw 2.000.000 and others which are not registered on income tax, the trading license is determined based on location (urban or rural).`,
            `<strong>Trading license rates are determined as follows:</strong>`,
 
           {
@@ -107,11 +104,15 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
 
 
         `<strong> a) Trading license tax calculation for the head office and branches</a>`,
-        `If a taxpayer has a head office and branches in Districts, a trading license tax declaration is required for the head office as well as for each branch of his or her business activities based on the turnover of the previous year for the head office and for each branch.`,
-        `In case a branch does not have or cannot determine its turnover, the trading license tax is declared based on the turnover of the head office.`,
-        `However, if all the branches are located in the same district as the head office, the taxpayer pays the trading license tax according to the turnover of the head office. If the branches are located in a district other than that of the head office, the trading license tax is unique and calculated basing on the turnover of the branch with the highest turnover.`,
-        `This principle doesn’t apply to motor vehicles, including motorcycles, and motorboats. If a taxpayer has multiple motor vehicles and motorboats used for profit-oriented activities, Trading License Tax must be paid for each.`,
-        `On the other hand, if a taxpayer carries out multiple activities by the same company at the same premises, Trading License Tax is only paid once for that premises. If a taxpayer carries out different business activities in different buildings, he/she files a trading license tax declaration for each business activity.`,
+        `<ul>`,
+        `<li><strong>Head Office & Multi-District Branches:</strong>File a separate declaration and pay based on the previous year's turnover for both the head office and each branch.</li>`,
+        `<li><strong>Branches Lacking Turnover Data:</strong>Calculate the tax using the head office's turnover if a branch has no measurable turnover.</li>`,
+        `<li><strong>Branches in the Same District:</strong>Pay a single tax based entirely on the head office's turnover when all branches reside in the same district.</li>`,
+        `<li><strong>Base Branches in Different Districts: </strong>Base the tax calculation on the turnover of the single branch that generated the highest turnover</li>`,
+        `<li><strong>Vehicles & Motorboats: </strong>Exempt from location-based grouping rules; tax must be paid individually for each profit-oriented motor vehicle, motorcycle, or motorboat. </li>`,
+        `<li><strong>Multiple Activities (Same Premises): </strong>Pay the tax only once if multiple activities operate through the same company at identical premises.</li>`,
+        `<li><strong>Multiple Activities (Different Buildings): </strong>File a separate declaration for each business activity if operations take place across different buildings.</li>`,
+        `</ul>`,
         `<blockquote>
         <strong>Example</strong> 
           <p>Lucie has a supermarket business. She has a warehouse where goods are kept, two shops in the same district where goods are sold. Lucie does not have to declare and pay Trading License Tax for the warehouse, but is required to declare and pay a single Trading License Tax for both shops. In case the two shops are located in different districts, each shop shall pay a separate trading licence tax. This also applies if the two are carrying different activities either in the same district or more than one district.</p>
@@ -129,15 +130,18 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
       title: { en: "Declaration and payment", fr: "Declaration et paiement", rw: "Kumenyekanisha no kwishyura" },
       content: {
         en: [
-      ` For the annual basis, the deadline to declare and pay Trading License Tax is 31st January of the same year. For quarter basis, the deadline to declare and pay Trading License Tax by is the end of the first month of the concerned quarter:`,
+          `The Trading License Tax is declared via the<a href="https://localgov.rra.gov.rw/rlgmsHome" target="_blank"> LGTMS</a>.`,
+          `For the annual basis, the deadline to declare and pay Trading License Tax is 31st January of the same year. `,
+          `For quarter basis, the deadline to declare and pay Trading License Tax by is the end of the first month of the concerned quarter:`,
+
           {
             type: "table",
             headers: ["Quarter", "Period", "Due date"],
             rows: [
-              ["Quarter 1", "1 January - 31 March", "31 January"],
-              ["Quarter 2", "1 April - 30 June", "30 April"],
-              ["Quarter 3", "1 July - 30 September", "31 July"],
-              ["Quarter 4", "1 October - 31 December", "31 October"],
+              ["Quarter 1", "From 1 January to 31 March", "31 January"],
+              ["Quarter 2", "From 1 April to 30 June", "30 April"],
+              ["Quarter 3", "From 1 July to 30 September", "31 July"],
+              ["Quarter 4", "From 1 October to 31 December", "31 October"],
             ],
              },
              `<blockquote>
@@ -154,7 +158,6 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
       content: {
         en: [
          `After declaring and paying Trading License Tax, taxpayers can print a Trading License Tax certificate.`,
-         `The Trading License Tax Certificates must be clearly displayed at the entrance of the business premises or clearly attached to the motor vehicle (including motorcycles) or motorboat for which the tax was declared and paid. The taxpayer must also be able to present the Trading License Tax Certificate at all times upon request.`,
 
         ],
       },

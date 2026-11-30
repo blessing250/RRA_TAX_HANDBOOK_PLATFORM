@@ -21,10 +21,9 @@ export const taxOnSaleOfImmovablePropertyDetail: LocalTaxDetailPage = {
       title: { en: "Tax rates", fr: "Taux d'imposition", rw: "Ibipimo by'umusoro" },
       content: {
         en: [
-          ` There is established a tax on sale of immovable property levied in accordance with the following rates and modalities:`,
           `<ul>`,
-             `<li> A rate of 2% is levied on the sale value of an immovable property for commercial use if the seller is a taxpayer registered for income tax`,
-              `<li> Rate of 2.5% is levied on the sale value of an immovable property sold by a person not registered for income tax</li>`,
+             `<li> A rate of 2% is levied on the sale value of an immovable property for commercial use if the seller is a taxpayer registered for income tax.</li>`,
+              `<li> Rate of 2.5% is levied on the sale value of an immovable property sold by a person not registered for income tax.</li>`,
               `</ul>`,
 
         ],

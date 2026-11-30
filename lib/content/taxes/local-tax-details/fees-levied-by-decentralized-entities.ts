@@ -12,13 +12,12 @@ export const feesLeviedByDecentralizedEntitiesDetail: LocalTaxDetailPage = {
   },
   intro: {
     en: [
-           ` Fees levied on services and certificates delivered by decentralised entities as follows:`,
+           ` Fees levied on services and certificates delivered by decentralised entities as following:`,
            `<ul>
-            <li>fees on the use of public domain of State.
-            <li>fees on services delivered by decentralised entities.
-            <li> charges levied as fees.
+            <li>Fees on the use of public domain of State.
+            <li>Fees on services delivered by decentralised entities.
+            <li> Charges levied as fees.
             <ul>`,
-            `However, a decentralised entity is prohibited to set any other kind of fees or charges levied as fees not specified in the Presidential Order nº 075/01 of 04/12/2023 determining fees levied on services and certificates delivered by decentralised entities.`,
 
     ],
   },
@@ -28,11 +27,10 @@ export const feesLeviedByDecentralizedEntitiesDetail: LocalTaxDetailPage = {
       title: { en: "Third parties that collect decentralised entities fees", fr: "Tiers collecteurs", rw: "Abandi bakusanya amahoro" },
       content: {
         en: [
-              `Ngali Holdings Ltd is mandated to support RRA in collecting all local government fees. Millennium Savings and Investment Cooperative (MISIC) also collects parking fees.`,
-              `In addition, the declaration and payment of the following decentralized entities fees is now processed through the e-Government platform known as Irembo or Rwanda Online:`,
               `<ul>
-                <li> Civil status certificates, including Birth, Marriage and Death certificates.
-                <li> Transfer of land titles.
+              <li>Ngali Holdings Ltd: Support RRA in collecting local government fees.</li>
+                <li> Millennium Savings and Investment Cooperative (MISIC): Support the collection of parking fees.</li>
+                <li> Irembo: e-Government platform used to pay services and certificates.</li>
                 <ul>`,
 
         ],
@@ -43,7 +41,7 @@ export const feesLeviedByDecentralizedEntitiesDetail: LocalTaxDetailPage = {
       title: { en: "Declaration and payment", fr: "Declaration et paiement", rw: "Kumenyekanisha no kwishyura" },
       content: {
         en: [
-              `The deadline to declare and pay decentralized entities fees depends upon the basis of the fee. Fees charged for a service, such as fees on official certificates and documents to be notified by the public notary, must be declared and paid before the service is delivered.`,
+              `Fees charged for official certificates and documents to be notified by the public notary, must be declared and paid before the service is delivered.`,
               `Fees payable on an annual basis, such as fees on advertising, must be declared and paid no later than 31st December of that year.`,
         ],
       },
@@ -53,136 +51,10 @@ export const feesLeviedByDecentralizedEntitiesDetail: LocalTaxDetailPage = {
       title: { en: "Decentralized entities' fees and rates", fr: "Frais et taux", rw: "Amahoro n'ibipimo" },
       content: {
         en: [
-       ` The rates of many decentralized entities fees are variable, within certain thresholds, depending upon certain factors such as the location, i.e., urban, trading centre, or rural, or the vehicle details. The exact rate, within the thresholds, is determined by the District Council on an annual basis by the 30th June.`,
-        `The list of local government fees is detailed in the <a href="https://www.rra.gov.rw/fileadmin/user_upload/Iteka_rya_Perezida_04.12.2023_ku_mahoro_kuri_serivise_n_ibyemezo_bitangwa_2023.pdf"target="_blank" rel="noopener noreferrer"> Presidential Order Determining Fees Levied For Public Services And Certificates Delivered by Decentralized Entities are displayed below:</a> `,
-        `<strong>Fees charged on public parking on road:</stron>`,
-          `<ul>
-           <li>FRW 200 per hour – FRW 30,000 per month
-           <ul>`,
-              `<strong>Fees charged on fenced public parking:</strong>`,
-              `<ul>
-             <li> A vehicle used for public transport not more than 18 seats and small cars used as taxis: FRW 500 per day.
-             <li> A vehicle of 19 to 30 seats used for public transport: FRW 1,000 per day.
-              <li>A vehicle of 31 to 50 seats used for public transport: fee ranges from FRW 1,500 to FRW 3,000 per day.
-              <li>A vehicle of more than 50 seats used for public transport: fee ranges from FRW 3,500 to FRW 10,000 per day.
-             <li> A vehicle not used for public transport which enters in a public parking is subject to FRW 200 every time it enters a public parking.
-            </ul>`,
-                  `<strong>Fees levied on boat public parking:</strong>`,
-                  `<ul>
-                   <li> Motor boat with loading capacity of equal to or less than five tons:</li>
-                   <ul> 
-                      <li>FRW 150 per day.</li>
-                      <li>FRW 4,000 per month.</li>
-                      </ul>
-                   <li> Motor boat with loading capacity exceeding five tons:</li>
-                   <ul>
-                     <li>FRW 200 per day</li>
-                     <li>FRW 5,000 per month</li>
-                     </ul>
-                   <li> A small boat without engine:</li>
-                   <ul>   
-                      <li>FRW 100 per day.</li>
-                      <li>FRW 3,000 per month</li>
-                      </ul>
-                    <li>Fee for use of public market:</li>
-                    <ul>
-                   <li> FRW 500 per day.</li>
-                   </ul>
-                    <li>Livestock trade Fee:</li>
-                    <ul>
-                    <li>A cow: FRW 3,000.</li>
-                    <li>A goat: FRW 500.</li>
-                    <li>A pig: FRW 700.</li>
-                    <li>A sheep: FRW 500.</li>
-                    </ul>
-                    <li>Fee for use of slaughterhouse organised by a decentralised entity:</li>
-                    <ul>
-                    <li>A cow: FRW 2,000.</li>
-                    <li>A goat: FRW 500.</li>
-                   <li> A pig: FRW 1,000.</li>
-                    <li>A sheep: FRW 500.</li>
-                    <ul>
-                  </ul>`,
-                  `<strong>Civil marriage on a day different from the day fixed by the Council of a decentralised entity:</strong>`,
-                  `<ul>
-                      <li>     FRW 50,000</li>
-                      </ul>`,
-                      `<strong> Building permit, renewal of the building permit or for authorisation to change reasons based on the request for the building permit:</strong>`,
-                      `<ul>
-                        <li>        FRW 20,000 for the floor area not exceeding 100 sqm.</li>
-                          <li>FRW 100,000 for the floor area ranging from above 100 sqm to 200 sqm.</li>
-                            <li>    FRW 150,000 for the floor area ranging from above 200 sqm to 500 sqm.</li>
-                              <li>  FRW 200,000 for a floor area of more than 500 sqm.</li>
-                      <ul>`,
-                    `<strong> Records, certificates and services</strong>`,
-                    `<ul>
-                         <li>      A civil status record: FRW 1,500</li>
-                             <li>   An extract of a civil status record: FRW 1,000.</li>
-                              <li>  An identity card: FRW 500.</li>
-                              <li>  A certificate for the loss of an identity card: FRW 3,000.</li>
-                               <li> A birth certificate: FRW 500</li>
-                               <li> A marriage certificate: FRW 500</li>
-                                <li>A celibacy certificate: FRW 500</li>
-                                <li>A divorce certificate: FRW 500</li>
-                                <li>Public auction conducted by a non-professional bailiff on immovable property: FRW 5,000.</li>
-                      </ul>`,
-
-                    ` <strong> Documents notarized by a public notary</strong>`,
-                      `<ul>
-                             <li>   Authentication of signature on a document: FRW 1,200.</li>
-                             <li>   Certification of document authenticity: FRW 1,500.</li>
-                              <li>  Certification of the conformity of a copy to the original: FRW 1,500.</li>
-                                <li>Authentication of signatures: FRW 1,200.</li>
-                                <li>Certification of by-laws: FRW 500 for each page.</li>
-                                <li>Certification of any contract is FRW 500 for each page</li>
-                                <li>Issuance of other notarial deeds provided for by law: FRW 500 for each page.</li>
-                      </ul>`,
-                     `<strong> Non-electronic advertising billboards are fixed as follows:</strong>`,
-                            `<ul>
-                              <li>In the City of Kigali: FRW 20,000 per sqm per year.</li>
-                              <li> In satellite or secondary cities: FRW 15,000 per sqm per year</li>
-                              <li> Elsewhere in the country: 10,000 FRW per sqm per year.</li>
-                               <ul>`,
-                      `Electronic advertising billboard: FRW 100,000 per year, regardless of its size and its location. This fee can be valued and paid quarterly at the request of the advertiser.`,
-                     ` Other advertising billboards with non-permanent messages require authorization from the competent authority and are subject to a fee of 5,000 FRW per day.`,
-                      `If the advertising billboard advertises on both sides, each side is subject to charges.`,
-                      `Fee for use of loudspeaker for advertisement`,
-                      `<ul>
-                              <li>  In the City of Kigali: FRW 100,000 per day.</li>
-                              <li> In satellite or secondary cities: FRW 50,000 per day.</li>
-                              <li> Elsewhere in the country: FRW 10,000 per day.</li>
-                              <li> Use of a banner is FRW 7,500 per day.</li>
-                      </ul>`,
-                     `Fee on advertisement means not specified in the Presidential Order is FRW 10,000 per quarter or FRW 1,000 per day.`,
-                      `Fees on boat number plate:`,
-                      `<ul>
-                            <li>    A motor boat: FRW 15,000.</li>
-                            <li>    A non-motorised boat: FRW 5,000.</li>
-                      </ul>`,
-                      `Fees on communication towers:`,
-                      `<ul>
-                           <li>    FRW 2,000 on every meter of the tower’s vertical length per year.</li>
-                             <li>   The height of the building or structure on which the tower is erected is charged FRW 1,000 per meter of the vertical length per year.</li>
-                      </ul>`,
-                     ` Commercial transportation of quarry materials:`,
-                     `<ul>
-                      <li>    Per round of the vehicle, on commercial transportation of quarry materials is FRW 1,000 per m3.</li>
-                      </ul>`,
-                      `Commercial transportation of bricks or tiles:`,
-                      `<ul>
-                             <li>   FRW 1,000 per m3 per round of the vehicle transporting bricks.</li>
-                            <li> FRW 500 per m3 per round of the vehicle transporting tiles.</li>
-                      <ul>`,
-                      `Forest products:`,
-                      `<ul>
-                            <li>    FRW 150 per plank, payable by the producer of planks.</li>
-                               <li> FRW 150 per bag of charcoal paid by the charcoal maker.</li>
-                             <li>   FRW 1,000 per m3 of firewood, payable by the woodcutter.</li>
-                              <li>  FRW 1,000 per m3 of beams, payable by the woodcutter.</li>
-                      <ul>`,
-                      `The process for declaring these fees varies, depending upon the type of fee. These different processes for declaring are explained in more detail on page 338.`,
-                      `Note that vulnerable people may request a waiver from fees by the District Council for all of the following fees.`,
-         
+       `The exact rate, within the thresholds, is determined by the District Council on an annual basis by the 30th June.`,
+        `All the fees are detailed in the <a href="https://www.rra.gov.rw/fileadmin/user_upload/Iteka_rya_Perezida_04.12.2023_ku_mahoro_kuri_serivise_n_ibyemezo_bitangwa_2023.pdf"target="_blank" rel="noopener noreferrer"> Presidential Order Determining Fees Levied For Public Services And Certificates Delivered by Decentralized Entities are displayed below:</a> `,
+        `A decentralised entity is prohibited to set any other kind of fees or charges levied as fees not specified in the Presidential Order.`,
+       
       
   ],
 },
@@ -342,35 +214,17 @@ export const feesLeviedByDecentralizedEntitiesDetail: LocalTaxDetailPage = {
       content: {
         en: [
           `<strong>i) Penalties for late declaration of Decentralised Entities Taxes and Fees</strong>`,
-         ` A Decentralised Entities Tax and Fee registered taxpayer who has failed to submit a tax declaration within the required time must still declare and pay, and is subject to an additional three penalties:`,
+        
          `<ul>
-            <li>  1.5% interest of the unpaid tax due per month.</li>
-            <li> A fine equal to 40% of the tax due if the declaration is submitted late.</li>
-            <li>   An additional fine for late payment of 10% of the tax due, up to a maximum of FRW 100,000.</li>
+            <li>1.5% interest of the unpaid tax due per month </li>
+            <li> A fine equal to 40% of the tax due if the declaration is submitted late</li>
+            <li>An additional fine for late payment of 10% of the tax due, up to a maximum of FRW 100,000 </li>
           </ul>`,
-          `<blockquote>
-         <strong >Example</strong>
-              <p> Amahoro declared Trading License Tax for the 2024 tax period. Instead of declaring by the 31st January 2024, she finally declared and paid on 18th March 2024 (within two months late). The tax due for this tax period was FRW 160,000.</p>
-               <p>Amahoro’s penalty for declaring late is:</p>
-              <p> (1) FRW 160,000 * 1.5% * 2 = FRW 4,800</p>
-              <p> (2) FRW 160,000 * 40% = FRW 64,000</p>
-              <p> (3) FRW 160,000 * 10% = FRW 16,000.</p>
-              <p> In addition to the FRW 160,000 tax due, Amahoro must thus pay FRW 4,800 + FRW 64,000 + FRW 16,000 = FRW 84,800.</p>
-           </blockquote>`,
-          ` <strong>  What are the penalties for late payment of Decentralised Entities Taxes and fees?</strong>`,
-         `  A Decentralised Entities Tax and Fee registered taxpayer who has submitted a tax declaration, but failed to pay the full amount of taxes due within the required time must still pay the full amount of taxes due, and is subject to two additional penalties:`,
-               `<ul>      
-              <li> 1.5% interest of the unpaid tax due per month.</li>
-              <li>   10% of the unpaid tax due, up to a maximum of FRW 100,000.</li>
-              </ul>`,
-                        ` The same penalties also apply to late payment of Decentralised Entities fees.`,
-                       `<strong> What are the penalties for not registering for Trading License Tax or not presenting a Trading License Tax certificate when requested?</strong>`,
-                       ` It is illegal to conduct business activities without having declared and paid Trading License Tax for the concerned tax period. Failure to present a valid Trading License Tax certificate when requested is subject to a penalty of FRW 10,000. In addition, the district has the right to temporarily close down any business activities.`,
-                   `<strong>  What are the penalties for a taxpayer who declares incomplete, incorrect or fraudulent information?</strong>`,
-                       ` A taxpayer who submits a declaration, but is found to have declared incomplete, incorrect or fraudulent information, must pay the unpaid tax due and is subject to an additional penalty of 40% of the tax due.`,
-       
-     
-
+          `<strong>ii) Penalties for late payment of Decentralised Entities Taxes </strong>`,
+          `<ul>
+          <li>1.5% interest of the unpaid tax due per month</li>
+          <li>10% of the unpaid tax due, up to a maximum of FRW 100,000</li>
+          </ul>`,
         ],
       },
     },

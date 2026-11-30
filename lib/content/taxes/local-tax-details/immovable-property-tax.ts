@@ -12,7 +12,7 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
   },
   intro: {
     en: [
-     ` Immovable Property Tax is a tax levied on the market value of a building and the surface of a plot of land. The land and buildings are referred to as the ‘Immovable Property’. In order to facilitate taxpayers, the market value of the building only needs to be assessed every five years, unless major changes in the building and structures occur.`,
+     ` Immovable Property Tax is a tax levied on the market value of a building and the surface of a plot of land. In order to facilitate taxpayers, the market value of the building only needs to be assessed every five years, unless major changes in the building and structures occur.`,
     ],
   },
   sections: [
@@ -27,12 +27,16 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
         en: [
              `The immovable property tax is declared and paid by:`,
              `<ul>`,
-              `• The owner, the usufructuary or any other person considered to be the owner.`,
-              `• The proxy of an owner who lives abroad.`,
-              `</ul>`,
-             ` The tax liability on immovable property is not terminated or deferred if the owner of immovable property has disappeared without leaving behind a proxy or other person to manage the immovable property on his or her behalf. `,
-              `If any land or property is owned by more than one co-owner, the co-owners shall appoint and authorise one owner or any other person as a proxy to represent them collectively as a group of taxpayers.`,
-              `If co-owners of immovable property did not appoint a co-owner or a proxy to represent them collectively as a group of taxpayers, the tax obligations related to the immovable property are settled in accordance with laws regulating co-owned property.`,
+              `<li>	The registered owner, even if the title deed has not yet been transferred into their name..</li>`,
+              `<li>A person who has occupied or used the property for at least 2 years as if they were the owner, when the legal owner is unknown</li>`,
+              `<li>A representative (proxy) acting on behalf of an owner who lives abroad.</li>`,
+                 ` <li>A usufructuary who has the legal right to use and benefit from the property.</li>`,
+                `<li>An administrator of abandoned property who is a person legally appointed to manage abandoned property.</li>`,
+                `</ul>`,
+                  `The tax liability on immovable property is not terminated or deferred if the owner of immovable property has disappeared without leaving behind a proxy or other person to manage the immovable property on his or her behalf. `,
+                  `If any land or property is owned by multiple parties, the co-owners must appoint and authorize one representative or proxy to act on behalf of the group.`,
+
+                  `If co-owners of immovable property did not appoint a co-owner or a proxy to represent them collectively as a group of taxpayers, the tax obligations related to the immovable property are settled in accordance with laws regulating co-owned property.`,
         ],
       },
     },
@@ -49,15 +53,6 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
            `</ul>`,
           `However, if the immovable property consists of a plot of land, a building and its improvements, the tax on immovable property is calculated on the market value of both the building and the related plot of land if the two are subject to tax.`,
 
-        ],
-      },
-    },
-    {
-      id: "taxable-value-of-the-immovable-property",
-      title: { en: "Taxable value of the Immovable Property", fr: "Valeur imposable", rw: "Agaciro gasoreshwa" },
-      content: {
-        en: [
-         `If there is no building on a plot of land, the tax is calculated on each square metre of the whole surface of the plot of land. If there is a building on a plot of land, the tax is calculated on each square metre of the whole surface of the plot of land and the market value of the building.`,
         ],
       },
     },
@@ -79,12 +74,12 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
       },
     },
     {
-      id: "when-is-the-immovable-property-valued",
-      title: { en: "When is the Immovable Property valued", fr: "Quand le bien est evalue", rw: "Igihe umutungo utimukanwa uhabwa agaciro" },
+      id: "when-to-value-immovable-property",
+      title: { en: "When to Value Immovable Property", fr: "Quand le bien est evalue", rw: "Igihe umutungo utimukanwa uhabwa agaciro" },
       content: {
         en: [
-              `The market value of each immovable property is required to be valued on the basis of a five-year cycle.`,
-              `The first valuation of the immovable property is 1st January of the first taxable year. Unless significant changes to the value of the property occur, no subsequent valuations are required within the five-year assessment cycle. At the beginning of each five-year assessment cycle, the market value of the building is revised.`,
+              `The market value of each immovable property is required to be valued on the basis of a five-year cycle`,
+              `The first valuation of the immovable property is 1st January of the first taxable year.`,
               `Although valuation generally only takes place once in the five-year assessment cycle, declaration and payment must be made every year.`,
               `This five-year cycle can be disturbed if, due to major changes in the building and structures, the value of the immovable property increases or decreases by more than 20% within an assessment cycle.`,
               `If the RRA believes that a taxpayer’s self-assessment on the value of the building is undervalued, it will proceed to a counter-valuation. The value from the counter-valuation will be considered as the final market value only if the difference between the taxpayer’s self-assessment and RRA’s counter-valuation is more than 20%.`,
@@ -97,24 +92,7 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
       title: { en: "Exemptions for Immovable Property Tax", fr: "Exonerations", rw: "Ibisonewe" },
       content: {
         en: [
-                 `   The following immovable properties are exempted from the immovable property tax:`,
-                     `<ul>`,
-                      `• One building intended by the owner to be occupied as his or her dwelling and its annex buildings located in a residential plot for one family. That building remains considered as his or her dwelling even when he/she does not occupy it for various reasons.`,
-                      `• Immovable property determined by the district Council or the Council of the City of Kigali as owned by vulnerable persons.`,
-                      `• Immovable property owned by the State, decentralized entities and public institutions, except if they are used for profit-making activities or for leasing.`,
-                      `• Immovable property belonging to foreign diplomatic missions in Rwanda if their countries do not levy tax on immovable property of Rwanda’s diplomatic missions.`,
-                      `• Land used for agricultural, livestock or forestry activities whose area is equal to or less than two hectares.`,
-                      `• Land reserved for construction of residential houses but where no basic infrastructure has been erected.`,
-                      `• Plot of land on which a condominium is built or meant for construction of a condominium. `,
-                      `<ul>`,
-                      `<blockquote>
-                     <strong> Example</strong>
-                         <p> Amahoro is a farmer and lives in a small house on her 30,000m2 farm. As the land usage is agricultural, the first 20,000m2 of land is exempted. Therefore, Amahoro is only required to pay the Immovable Property Tax on the remaining 10,000m2 of land.</p>
-                         </blockquote>`,
-                         `<blockquote>
-                         <strong> Example</strong>
-                        <p> As Musafiri intends to live with his family on his residential property, the building component is not subject to property tax. Therefore, Musafiri is only required to pay tax for the plot of land.</p>
-                          </blockquote>`,
+                `Immovable properties that are exempted from the immovable property tax are listed in the article 12 of the law about sources of revenues for decentralized entities available<a href="https://www.rra.gov.rw/fileadmin/user_upload/LAW_about_sources_of_revenues_for_decentralized_entities.pdf" target="_blank"> here</a>`,
         ],
       },
     },
@@ -125,14 +103,16 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
         en: [
                           ` The tax rate on immovable property is determined as follows:`,
                           `<ul>`,
-                          `• Zero to FRW 80 per square meter of the surface of land.`,
-                         `• 0.5% of the market value of both the building and related plot of land for residential use.`,
-                          `• 0.3% of the market value of both building and related plot of land for commercial use.`,
-                          `• 0.1% of the market value of both the building and related plot of land for industrial use, building and plot belonging to micro-enterprises and small businesses.`,
+                          `<li>	0 to FRW 80 per square meter of the surface of land.</li>`,
+                          `<li>0.5% of the market value of both the building and related plot of land for residential use.</li>`,
+                          `<li>0.3% of the market value of both building and related plot of land for commercial use.</li>`,
+                          `<li>0.1% of the market value of both the building and related plot of land for industrial use, building and plot belonging to micro-enterprises and small businesses.</li>`,
+                          `</ul>`,
+                          `<ul>`,
                          ` However, special consideration is given to the following:`,
-                          `• A plot and a building for residential use of three floors are taxed at the rate of 0.25% of their market value.`,
-                          `• Plot and a building for residential use with more than three floors are taxed at the rate of 0.1% of their market value.`,
-                          `• In determining the taxable value of a commercial or industrial building, machinery and other equipment attached to the building are not considered. `,
+                          `<li>A plot and a building for residential use of three floors are taxed at the rate of 0.25% of their market value.</li>`,
+                          `<li>Plot and a building for residential use with more than three floors are taxed at the rate of 0.1% of their market value.</li>`,
+                          `<li>In determining the taxable value of a commercial or industrial building, machinery and other equipment attached to the building are not considered.</li>`,
                          `</ul>`,
                          `<blockquote>
                         <strong> Example </strong>
@@ -152,9 +132,9 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
       content: {
         en: [
           `The tax rate on the surface of plot of land is determined by the location of the land and the land use:`,
-          `<ul`,
-        `• FRW 0 – FRW 80 per square metre per year (set by the District Council).`,
-        `• First 20,000 square metres are exempt if the land is used for agriculture or livestock activities. `,
+          `<ul>`,
+        `<li>FRW 0 – FRW 80 per square metre per year (set by the District or City of Kigali’s Council).</li>`,
+        `	<li>The first 2 hectares of land used for agricultural or livestock activities are exempt from this tax.</li>  `,
           `</ul>`,
           `<blockquote>
            <strong>  Example </strong>
@@ -170,8 +150,8 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
       title: { en: "Declaration", fr: "Declaration", rw: "Kumenyekanisha" },
       content: {
         en: [
-              `Immovable Property Tax is declared and paid on an annual basis, for each immovable property. The tax period is the calendar year, from 1st January until 31st December. `,
-            `The deadline to declare and pay Immovable Property Tax is 31st December of the same year. However, in the event of changes in the value of the immovable property by more than 20% within an assessment cycle, the taxpayer must submit a new tax declaration reflecting these value changes and pay it within one month. `,
+              `Immovable Property Tax is declared and paid on an annual basis. The tax period is the calendar year, and the deadline to declare and pay Immovable Property Tax is 31st December. `,
+            `However, in the event of changes in the value of the immovable property by more than 20% within an assessment cycle, the taxpayer must submit a new tax declaration reflecting these value changes and pay it within one month. `,
             `<blockquote>
             <strong>  Example </strong>
            <p> Nshuti owns a house with land liable to Immovable Property Tax. He must declare and pay his Immovable Property Tax for the tax period in 2023 – from 1st January 2023 until 31st December 2023 – by the deadline of 31st December 2023. Given that there will be no substantial change in the value of his immovable property, his declaration of the year 2023 will also determine the tax to be paid on the building in the following year – which is in the same tax assessment cycle.</p>
@@ -186,7 +166,7 @@ export const immovablePropertyTaxDetail: LocalTaxDetailPage = {
       content: {
         en: [
           `If Immovable Property is purchased in a given tax period, the old owner must declare and pay the amount including the month of the ownership transfer. The new owner must declare and pay Immovable Property Tax for the remaining months.`,
-           `No transfer of ownership of an immovable property can take place without all due taxes having been paid to RRA. `,
+           `No transfer of ownership of an immovable property can take place without all due taxes having been paid to RRA.  `,
            `<blockquote>
           <strong>  Example </strong>
           <p> The most recent valuation of Rukundo’s immovable property implied that the Immovable Property Tax to be paid is FRW 60,000 per year. As Rukundo sells his plot to Amahoro in August 2023, Rukundo needs to pay the Immovable Property Tax for eight months of 2023 before he can transfer the plot. Amahoro needs to pay the Immovable Property Tax for the remaining four months. </p>
