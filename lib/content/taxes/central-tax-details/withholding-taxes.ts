@@ -27,10 +27,17 @@ export const withholdingTaxesDetail: CentralTaxDetailPage = {
       },
       content: {
         en: [
-          `Withholding taxes (WHT 15% and WHT 3%) are withheld on different types of income as explained here below.`,
-          `<strong>1.Withholding Tax of 15%</strong>`,
+          `<strong>1. Withholding Tax of 15%</strong>`,
           ` It is withheld and paid on income received by non-registered businesses or registered businesses without proof of their most recent income tax declaration. It applies to the following types of income:`,
-          `<ul><p>1. Interest income.</p><p>2.Dividend income.</p><p>3.Royalty income.</p><p> 4.Service fees.</p><p> 5. Performance payments.</p><p> 6. Gambling proceeds.</p><p> 7. Payments for goods.</p><p> 8. Public tender income.</p></ul>`,
+          `<ul>`,
+           `<li>Interest income.</li>`,
+           `<li>Dividend income.</li>`,
+           `<li>Royalty income.</li>`,
+           `<li>Service fees.</li>`,
+           `<li>Performance payments.</li>`,
+           `<li>Payments for goods.</li>`,
+           `<li>Public tender income.</li>`,
+          `</ul>`,
          `<strong>1.1.1 Withholding on interest income</strong>`,
            `Interest income is subject to withholding tax of 15%. Interest income includes income from loans, deposits, guarantees, current accounts, government securities, bonds and negotiable securities. It excludes interest income on deposits held for at least one year.`,
             `However, interest income on securities listed on capital markets and interest arising from investments in listed bonds with a maturity of three years and above can be withheld from Rwandan or EAC citizen registered taxpayers at the rate of 5%. `,
@@ -68,33 +75,26 @@ export const withholdingTaxesDetail: CentralTaxDetailPage = {
           </blockquote>`,
           `<strong>1.1.5 WHT on ‘performance payment’</strong>`,
           `Performance payments are subject to withholding tax of 15%. Performance payments include payments of any kind made to an artist, musician or sportsperson for a performance in Rwanda. This is irrespective of whether the payments are made directly or through an entity that is not resident in Rwanda.`,
-            `<strong>1.1.6 WHT on ‘gambling proceeds </strong>`,
-             `Gambling proceeds won by the player during gaming activities are subject to withholding tax of 15%. Gambling proceeds are defined as the difference between the winnings of a player and the amount of money invested by the player from the start until the end of the game.`,
-             `The declaration process for Withholding Tax of 25% on gambling proceeds is similar to Gaming Tax.`,
-             `<strong>1.1.7 WHT on ‘payments for goods and services supplied by non-registered taxpayers</strong>`,
+             `<strong>1.1.6 WHT on ‘payments for goods and services supplied by non-registered taxpayers</strong>`,
              `Payments of any kind for any goods and services supplied by non-registered taxpayers are subject to withholding tax of 15%. ‘Non-registered taxpayers’ refers to any individual or business without a unique Taxpayer Identification Number (TIN). This includes payments made for goods and services supplied by companies or individuals outside Rwanda that are not registered with RRA.`,
-              `<strong>1.1.8 WHT on public tenders payments</strong>`,
+              `<strong>1.1.7 WHT on public tenders payments</strong>`,
                  ` A 15% rate applies if the tender recipient is not registered with the Tax Administration or is registered but has no recent income tax declaration.`,
-             `<strong>1.2 WITHHOLDING TAX OF 3% (WHT 3%)</strong>`,
+               `<strong>  I.2. Withholding tax on winnings from gaming activities</strong>`,
+              ` A company engaged in gaming activities withholds 25% tax on the difference between the player’s winnings and the amount wagered by the player.`,
+
+             `<strong>1.3 WITHHOLDING TAX OF 3% (WHT 3%)</strong>`,
             ` WHT 3% is required to be withheld and paid by public institutions on payments to the successful bidders of public tenders who are registered and have proof of their recent income tax declaration.`,
            `Tax Compliance Certificate (Quitus Fiscal) holders are not required to have WHT 3% withheld and paid on their behalf.`,
-           `<strong>1.3 Other Withholdings</strong>`,
-           `<strong> a. Based on Double Taxation Agreement (DTA)</strong>`,
-            ` withholding tax 15% can have a reduced rate:`,
-            `<ul>
-            <li>Withholding on interests: 10% or 5% depending on agreement.</li>
-            <li>Withholding on dividend: 10% or 5% depending on agreement.</li>
-            <li>Withholding on Professional and Management Fees: 12%.</li>
-            <li>Withholding on Services: 10%.</li>
-            </ul>`,
+           `<strong>1.4 Other Withholdings</strong>`,
+           `<strong> a)	Based on Double Taxation Avoidance Agreement (DTAA)</strong>, withholding tax of 15% can have a reduced rate.`,
             `<strong> b) Based on other considerations: </strong>`,
             `<ul>
             <li> Investments: Withholding on preferential tax (interests, dividend, and royalty) - 0%.</li>
              <li> Taxation of partners in partnership: Withholding on partners. The rate depends on either it is a company – 28% or individual enterprise – following PIT brackets.</li>
               <li> Type of service provided (Commissions – 15%, Board Member Allowance – 30%, Treasury Bonds – 15%, WOP Capital Gain – 10%, and WOP Gaming – 15%).</li>
-              <li> Withholding tax of 5% on imports for commercial use, levied on the cost, insurance and freight (CIF) value of goods at customs before they are released.</li>
+              <li> Withholding tax of 5% on imports for commercial use, levied on the cost, insurance and freight (CIF) value of goods at customs and is paid before they are released.</li>
              <li> WHT of 18% on VAT, withheld by a public procuring entity on all payments made for taxable goods and services supplied by successful bidders.</li>
-             <li> WHT of 0.5% or 3% depending on the type of mineral, withheld by a local mineral processing facility or a person who exports minerals from Rwanda. </li>
+             <li> WHT of rates from 0.5% to 3% depending on the type of mineral, withheld by a local mineral processing facility or a person who exports minerals from Rwanda. </li>
              </ul>`,
       
         ],
@@ -114,12 +114,9 @@ export const withholdingTaxesDetail: CentralTaxDetailPage = {
       title: { en: "Calculation", fr: "Calcul", rw: "Kubara" },
       content: {
         en: [
-         `Withholding taxes are required to be calculated before transmitting transactions of taxable income. The net amount of income that is actually transmitted is therefore equal to:`,
-          `<strong>Net Amount =</strong> Taxable Income – Tax Due`,
-         ` Where ‘Tax Due’ is equal to:`,
-          `<strong>Tax Due =</strong> Taxable Income* Tax Rate`,
-           `<strong>Note</strong> that the taxable income excludes any other taxes due on the transaction, such as Value Added Tax (VAT).`,
-          `It is important to note that there are specific circumstances where some of these transactions may be subject to reduced withholding tax rates instead of 15% mostly because of double taxation avoidance agreements.`,
+       `Withholding tax is deducted from the payment before the transaction is processed. `,
+       `Note that the taxable income excludes any other taxes due on the transaction, such as Value Added Tax (VAT).`,
+
       ],
       },
     },
@@ -129,58 +126,20 @@ export const withholdingTaxesDetail: CentralTaxDetailPage = {
       content: {
         en: [
           `Withholding taxes (WHT 15% and WHT 3%) are each declared and paid on a monthly basis.`,
-         `The withheld tax should be declared and paid to the tax Administration within fifteen (15) days following the month in which the tax was withheld. Declaration is done electronically through the E-tax system.`,
+         `The withheld tax should be declared and paid to the tax Administration within fifteen (15) days following the month in which the tax was withheld. Declaration is done electronically through the <a href="https://etax.rra.gov.rw/" target="_blank">E-tax system</a>.`,
           `A separate declaration is required for each type of withholding tax (including the different types of income subject to Withholding 15%). `,
-          "<strong>i) Annexures</strong>",
-             `  Firstly, download the Withholding Annexures from the E-Tax website.`,
-              `It is important to note that each type of withholding tax (including the different types of income subject to Withholding 15%) must complete their own annexure and declaration separately. The whole declaration process should be completed for each type of withholding tax before beginning the next type.`,
-             `The Withholding Annexure file has three tabs. Only the ‘Withholdings’ Tab needs to be completed, validated and saved for withholding taxes, the other tabs are for Gaming Taxes.`,
-            `<strong>ii) Withholdings Tab</strong>`,
-             ` This tab is applicable for any taxpayer who has withheld tax of 15% (except on gambling proceeds) or 3%.`,
-             `The ‘Withholdings’ tab has 8 columns. Each row is for a separate transaction where tax has been withheld. For each transaction, enter details on:`,
-             `<ul>`,
-            `-   Withholdee’s TIN ­– Enter the Taxpayer Identification Number (TIN) of the taxpayer receiving the income, from whom tax is being withheld and paid on their behalf. If they do not have a TIN, enter ‘999999999’ (nine ‘9’s).`,
-            `-   Withholdee’s Name – Enter the name of the taxpayer receiving the income, from whom tax is being withheld and paid on their behalf.`,
-            `-   Invoice/Transaction Number - Enter the unique invoice number of the transaction.`,
-            `-   Date of Withholding (dd/mm/yyyy) – Enter the date of the transaction, which must be entered in the format of dd/mm/yyyy such that 10th April 2017 is entered as 10/04/2017. Any other date format will not be accepted.`,
-            ` -   Nature of Goods/Services - Enter a brief description of the goods or services for which income is being withheld.`,
-            ` -   Amount on which to Withhold – Enter the total amount of income which is subject to withholding tax, excluding other taxes.`,
-            ` -   Rate Used – Enter the rate of tax withheld, without the percentage symbol. For example, withholding tax of 3% should be entered as ‘3’.`,
-            `-   Amount – Enter the amount of tax withheld. This should equal ‘Amount on Which to Withhold’ multiplied by ‘Rate Used’%.`,
-           `<ul>`,
+          
            ],
          },
-    },
- {
-      id: "declaration-submission",
-      title: { en: "Declaration submission", fr: "Soumission de déclaration", rw: "Injiringa y'ibidakora" },
-      content: {
-        en: [
-
-          ` In addition, it is important to select the correct type of withholding tax, with the different types of income subject to WHT 15% listed as ‘WOP – INTEREST’, ‘WOP – DIVIDEND’ and so on. Withholding tax of 15% on payments for goods and services supplied by non-registered taxpayers is listed as ‘WOP – SERVICES’. Finally, WHT 3% is listed as ‘WOP – PUBLIC SUPPLIES’. WOP refers to ‘Withholding On Payments’.`,
-          `The withholding taxes declaration forms require similar data to the annexures that have previously been completed. The important distinction is that in the withholding taxes declaration forms, the total combined values for all transactions for the withholding type during that tax period must be entered. Once all relevant white boxes have been entered, click ‘save’ to calculate the grey boxes automatically.`,
-          `<blockquote>
-         <strong>Example</strong>
-        <p> An example WHT 15% declaration form is entered below. This is a withholding tax of 15% on dividends. The WHT 15% due for this taxpayer in this tax period is FRW 877,500.</p>
-        </blockquote>`,
-        `After saving the declaration form, upload the annexures and then compare with the declaration form.`,
-        `<blockquote>
-         <strong>Example</strong>
-          <p>Continuing the example of the WHT 15% declaration above, the comparison between this WHT 15% declaration and the uploaded annexures is shown below. As all the comparison values are equal, the declaration can be certified and submitted.</p>
-         </blockquote>`,
-         `Once all the annexures and declaration values are equal, correct and certified, click to ‘Submit’ the declaration. After successfully submitting, this screen will load.`,
-         `Click ‘View Acknowledgement Receipt’ to view the RRA reference number and the total tax due that are required for payment. Remember that payment must also be made before the deadline to avoid penalties and fines.`,
-        ],
-      },
     },
     {
       id: "penalties-and-fines",
       title: { en: "Penalties and fines", fr: "Penalites et amendes", rw: "Ibihano n'amande" },
       content: {
         en: [
-              `Any penalties and fines are the liability of the ‘withholding agent’, where the withholding agent is defined as the source of the taxable income who is required to declare and pay the withholding tax.`,
-              `A withholding agent who fails to withhold tax at the point of transaction, is still liable to declare and pay the withholding tax, including any penalties and fines.`,
-                `  However, the withholding agent is entitled to recover the principal amount from the recipient of the income.`,
+              `Any penalties and fines are the liability of the withholding agent, meaning the person or entity responsible for declaring and paying the withholding tax on taxable income.`,
+              `If a withholding agent fails to deduct the tax at the point of transaction, they remain liable for declaring and paying the withholding tax, including any applicable penalties and fines.`,
+                `  However, the withholding agent may recover the principal tax amount from the recipient of the income.`,
                 `<strong> Note:</strong> Taxpayers may claim back Withholding taxes that have been withheld and paid on their behalf in Income Tax declarations.`,
 
 

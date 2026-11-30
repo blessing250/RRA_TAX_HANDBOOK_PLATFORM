@@ -81,7 +81,7 @@ export const domesticTaxSections: DomesticTaxAccordionItem[] = [
       rw: "Imisoro yakwa n'inzego zegerejwe abaturage",
     },
     text: {
-      en: "Taxes and fees levied by decentralised entities commonly known as Local Government Taxes (LGT) and fees are revenues collected by RRA on behalf of the district authorities.",
+      en: "These are the Taxes and fees levied by decentralised entities commonly known as Local Government Taxes (LGT). They are  collected by RRA on behalf of districts and the City of Kigali. Find details here. ",
       fr: "Les impots et frais preleves par les entites decentralisees, communement appeles impots locaux (LGT), sont des recettes collectees par la RRA pour le compte des autorites de district.",
       rw: "Imisoro n'amahoro byakwa n'inzego zegerejwe abaturage, bizwi nk'imisoro y'inzego z'ibanze (LGT), ni amafaranga akusanywa na RRA mu izina ry'ubuyobozi bw'uturere.",
     },

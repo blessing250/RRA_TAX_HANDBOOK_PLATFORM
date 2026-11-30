@@ -207,9 +207,9 @@ export default async function TaxTopicPage({
         <HandbookSection
           id="registration"
           paragraphs={[
-             `Each of the Decentralised Entities Taxes listed above, and many of the Decentralised Entities fees, must be declared using the Local Government Taxes (LGT) system. The LGT system is an online portal designed to make it easier for taxpayers to declare Decentralised Entities Taxes and fees. This can be done online, or with assistance from a RRA officer. `,
-            `To register, taxpayers must visit any RRA offices with either a Rwandan ID or Passport. The system is accessed via  <a href = "https://localgov.rra.gov.rw/">the link</a>`,
-            `If a taxpayer does not know their password, it can be reset by clicking ‘Forgot Password’ on the LGT system login and receiving a new password by SMS or email. `,
+             ` To register, visit any RRA offices with either a Rwandan ID or Passport. `,
+             `If you forgot your password, you can reset it <a href="https://localgov.rra.gov.rw/forgetPassword" target="_blank" className="text-rra-light-blue underline underline-offset-2 hover:text-rra-blue">here</a> and receive a new password by SMS or email`,
+
 
           ]}
         />

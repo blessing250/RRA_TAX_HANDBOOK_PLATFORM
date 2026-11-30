@@ -12,6 +12,7 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
   },
   intro: {
     en: [
+      `<strong>A. Penalties and Fines for late declaration and payment</strong>`,
               ` A taxpayer who has failed to submit a tax declaration and payment within the required deadline must still declare and pay, and is subject to:`,
         
     ],
@@ -19,7 +20,7 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
   sections: [
     {
       id: "administrative-fine-for-non-declaration-and-non-payment",
-      title: { en: "Administrative fine for non-declaration and non-payment", fr: "Amende administrative", rw: "Ihane ryo kutamenyekanisha no kutishyura" },
+      title: { en: "i) Administrative fine for non-declaration and non-payment", fr: "Amende administrative", rw: "Ihane ryo kutamenyekanisha no kutishyura" },
       content: {
         en: [
          `   A taxpayer who fails to declare and pay tax within the time limit provided by law pays such a tax and is liable to an administrative fine as follows:`,
@@ -32,8 +33,8 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
       },
     },
     {
-      id: "interest-rates-for-late-payment",
-      title: { en: "Interest rates for late payment", fr: "Interets de retard", rw: "Inyungu z'ubukererwe" },
+      id: "ii) interest-rates-for-late-payment",
+      title: { en: "ii) Interest rates for late payment", fr: "Interets de retard", rw: "Inyungu z'ubukererwe" },
       content: {
         en: [
        ` <ol>
@@ -46,7 +47,7 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
     },
     {
       id: "fixed-administrative-fines-for-late-filing",
-      title: { en: "Fixed administrative fines for late filing", fr: "Amendes fixes pour depot tardif", rw: "Amande agenwe yo gutinda kumenyekanisha" },
+      title: { en: "iii) Fixed administrative fines for late filing", fr: "Amendes fixes pour depot tardif", rw: "Amande agenwe yo gutinda kumenyekanisha" },
       content: {
         en: [
               `<ul>
@@ -63,15 +64,15 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
     },
     {
       id: "penalties-for-late-payment-despite-timely-declaration",
-      title: { en: "Penalties for late payment despite timely declaration", fr: "Penalites pour paiement tardif", rw: "Ibihano byo gutinda kwishyura" },
+      title: { en: "B. Penalties for late payment despite timely declaration", fr: "Penalites pour paiement tardif", rw: "Ibihano byo gutinda kwishyura" },
       content: {
         en: [
           
                 `  A taxpayer who declared the requisite tax on time, but did not pay, is subject to a fine for late payment depending on the period:`,
                ` <ol>
-             <p> a) Five percent (5%) of the tax due when the time limit for payment has not been exceeded by thirty (30) days.</p>
-             <p>b)  Ten percent (10%) of the tax due when the time limit for payment has been exceeded by thirty (30) days but not exceeded by sixty (60) days.</p>
-            <p>C) Thirty percent (30%) of due taxes if the time limit for payment has been exceeded by sixty (60) days.</p>
+             <p> 1. Five percent (5%) of the tax due when the time limit for payment has not been exceeded by thirty (30) days.</p>
+             <p>2.  Ten percent (10%) of the tax due when the time limit for payment has been exceeded by thirty (30) days but not exceeded by sixty (60) days.</p>
+            <p>3. Thirty percent (30%) of due taxes if the time limit for payment has been exceeded by sixty (60) days.</p>
                   <ol>`,
                  `<strong> Note:</strong>  A taxpayer to whom the Commissioner General granted extension for submitting tax declaration is not subject to administrative fine for late payment, unless the taxpayer failed to respect the extension period. However, interests for late payment remain due.`,
         ],
@@ -79,7 +80,7 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
     },
     {
       id: "repeat-the-offense",
-      title: { en: "Repeat the offense", fr: "Recidive", rw: "Gusubira mu ikosa" },
+      title: { en: "C) Repeat the offense", fr: "Recidive", rw: "Gusubira mu ikosa" },
       content: {
         en: [
             `  Administrative fines double for a second late filing and triple for the third and subsequent offenses of the same tax type if repeated within five years.`,
@@ -88,7 +89,7 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
     },
     {
       id: "penalties-for-tax-underdeclaration",
-      title: { en: "Penalties for tax underdeclaration", fr: "Penalites pour sous-declaration", rw: "Ibihano byo kumenyekanisha make" },
+      title: { en: "D) Penalties for tax underdeclaration", fr: "Penalites pour sous-declaration", rw: "Ibihano byo kumenyekanisha make" },
       content: {
         en: [
             ` Penalties depend on whether the taxpayer rectifies their own tax declaration or whether the taxpayer is found by RRA to have declared less than the correct amount.`,
@@ -111,7 +112,7 @@ export const domesticTaxPenaltiesAndFinesDetail: LocalTaxDetailPage = {
     },
     {
       id: "rules-concerning-interest-fixed-fines-and-repeat-offenders",
-      title: { en: "Rules concerning interest, fixed administrative fines and repeat offenders", fr: "Regles sur interets et recidive", rw: "Amategeko agenga inyungu n'isubiracyaha" },
+      title: { en: "E) Rules concerning interest, fixed administrative fines and repeat offenders", fr: "Regles sur interets et recidive", rw: "Amategeko agenga inyungu n'isubiracyaha" },
       content: {
         en: [
        `<ul>

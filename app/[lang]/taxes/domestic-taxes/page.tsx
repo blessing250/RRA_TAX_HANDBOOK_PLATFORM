@@ -15,6 +15,7 @@ import {
   domesticTaxesPage,
   domesticTaxSections,
 } from "@/lib/content/taxes/domestic-taxes"
+import { getLocalTaxDetailPage } from "@/lib/content/taxes/local-tax-details"
 import { localGovernmentTaxesPage } from "@/lib/content/taxes/local-government-taxes"
 import { getDictionary } from "@/lib/i18n/get-dictionary"
 import { isLocale, type Locale } from "@/lib/i18n/config"
@@ -108,17 +109,29 @@ export default async function DomesticTaxesPage({
           items={domesticTaxInformationSections.map(({ slug, title }) => ({
             value: slug,
             title: localizedText(title, locale),
-            content: (
-              <div id={slug} className="scroll-mt-28 space-y-3 text-sm leading-7 text-rra-black sm:text-base">
-                <p>{getLocalizedTopic(slug, locale)?.summaryText}</p>
-                <Link
-                  href={`/${locale}/taxes/${slug}`}
-                  className="text-rra-light-blue underline underline-offset-2 hover:text-rra-blue"
-                >
-                  {localizedText(domesticTaxesPage.detailsLinkLabel, locale)}
-                </Link>
-              </div>
-            ),
+            content: (() => {
+              const detail = getLocalTaxDetailPage(slug)
+
+              if (!detail) {
+                return null
+              }
+
+              return (
+                <div id={slug} className="scroll-mt-28 space-y-5 text-sm leading-7 text-rra-black sm:text-base">
+                  <HandbookSection paragraphs={localizedParagraphs(detail.intro, locale)} />
+                  {detail.sections.map((section) => (
+                    <section key={section.id} className="space-y-2">
+                      <h3 className="font-semibold text-rra-black">
+                        {localizedText(section.title, locale)}
+                      </h3>
+                      <HandbookSection
+                        paragraphs={localizedParagraphs(section.content ?? {}, locale)}
+                      />
+                    </section>
+                  ))}
+                </div>
+              )
+            })(),
           }))}
         />
       </div>

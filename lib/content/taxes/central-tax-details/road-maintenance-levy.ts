@@ -12,7 +12,8 @@ export const roadMaintenanceLevyDetail: CentralTaxDetailPage = {
   },
   intro: {
     en: [
-      `Road Maintenance Levy is a tax imposed on petrol, gas oil, and motor vehicles to fund road maintenance. The levy on petrol and gas oil is collected at the customs point. The levy on new or already registered motor vehicles is declared and paid annually to the Domestic Taxes Department, no later than 31st December of each year.`,
+      `Road Maintenance Levy is a tax imposed on petrol, gas oil, and motor vehicles to fund road maintenance. The levy on petrol and gas oil is collected at the customs point. `,
+     ` The levy on new or already registered motor vehicles is declared and paid annually to the Domestic Taxes Department, no later than 31st December of each year.`,
     ],
   },
   sections: [
@@ -21,7 +22,7 @@ export const roadMaintenanceLevyDetail: CentralTaxDetailPage = {
       title: { en: "Registration", fr: "Registration", rw: "Kwiyandikisha" },
       content: {
         en: [
-       ` There is no registration process for the Road Maintenance Levy. Simply possessing a taxable vehicle automatically makes it subject to this tax.`,
+       ` Owning a taxable vehicle automatically makes it subject to the road maintenance levy. The levy on petrol or gas oil is collected during the customs clearance process.`,
         ],
       },
     },
@@ -30,7 +31,9 @@ export const roadMaintenanceLevyDetail: CentralTaxDetailPage = {
       title: { en: "Tax rates", fr: "Taux d'imposition", rw: "Ibipimo by'umusoro" },
       content: {
         en: [
-          `The Road Maintenance Levy tax rates are the following:`,
+          `<strong>Fuel</strong>`,
+          `The rate of the levy on petrol or gas oil is 15% of the value of petrol or gas oil, including the cost of insurance and freight.`,
+          `<strong>Vehicles</strong>`,
           {
             type: "table",
             headers: ["Category", "Levy amount (FRW)"],
@@ -62,32 +65,7 @@ export const roadMaintenanceLevyDetail: CentralTaxDetailPage = {
         ],
       },
     },
-    {
-      id: "application-for-road-levy-maintenance-exemption",
-      title: {
-        en: "Application for Road Levy Maintenance exemption",
-        fr: "Demande d'exoneration de la taxe d'entretien routier",
-        rw: "Gusaba gusonerwa amafaranga yo gufata neza imihanda",
-      },
-      content: {
-        en: [
-          `<ol>`,
-          `<li> Login in to your E-Tax account</li><li>Navigate to Online requests</li>`,
-          `<li> Online requests</li>`,
-          `<li> Under request type select Exemption for motor vehicle road levy.</li>`,
-          `<li> Click view.</li>`,
-          `<li> Select category of exemption:</li>`,
-          `<ol>`,
-              `<li> Government</li>`,
-            `<li> High Commissions</li>`,
-            `<li> Embassies and diplomats accredited to Rwanda</li>`,
-             `<li>International organizations</li>`,
-             `</ol>`,
-          `7. Submit exemption and wait for approval notification</li>`,
-          `</ol>`,
-        ],
-      },
-    },
+   
     {
       id: "declaration",
       title: { en: "Declaration", fr: "Declaration", rw: "Kumenyekanisha" },
