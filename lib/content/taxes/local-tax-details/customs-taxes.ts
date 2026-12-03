@@ -13,7 +13,7 @@ export const customsTaxesDetail: LocalTaxDetailPage = {
   },
   intro: {
     en: [
-      "Customs duties are defined as all taxes, duties, levies and fees that are required to be paid to RRA on imported or exported goods. There is only a nominal processing fee for exports. Customs duties are paid by the importer or exporter of the goods, typically through a Clearing Agent.",
+      "Customs duties are taxes, duties, levies and other charges imposed on goods imported into or exported from Rwanda. They are generally payable by the importer or exporter and are usually declared and paid through a customs agent.",
     ],
     fr: [
       "Les droits de douane désignent les taxes, droits, prélèvements et frais qui doivent être payés à la RRA sur les marchandises importées ou exportées. Pour les exportations, seuls des frais de traitement nominaux s'appliquent. Les droits de douane sont généralement payés par l'importateur ou l'exportateur des marchandises, souvent par l'intermédiaire d'un agent en douane.",

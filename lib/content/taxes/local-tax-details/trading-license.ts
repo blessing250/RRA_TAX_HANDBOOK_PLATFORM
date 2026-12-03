@@ -6,7 +6,7 @@ import {
 export const tradingLicenseDetail: LocalTaxDetailPage = {
   slug: "trading-license",
   title: {
-    en: "Trading license",
+    en: "Trading license Tax",
     fr: "Licence commerciale",
     rw: "Icyangombwa cy'ubucuruzi",
   },
@@ -30,7 +30,7 @@ export const tradingLicenseDetail: LocalTaxDetailPage = {
                   FRW 120,000 * 10/12 = FRW 100,000</p>
                   </blockquote>`,
 
-                `If taxable activities end during a calendar year and the taxpayer has already paid the full Trading Licence Tax for the year, the taxpayer may be entitled to a refund, subject to an audit, for the remaining months of the year, excluding the month in which the activities ended or changed `,
+                `If taxable activities end during a calendar year and the taxpayer has already paid the full Trading Licence Tax for the year, the taxpayer may be entitled to a refund, subject to an audit, for the remaining months of the year, excluding the month in which the activities ended or changed.`,
                 `However, taxpayers conducting regular seasonal or periodic activities must pay the full Trading Licence Tax for the entire calendar year, even if the taxable activities do not take place throughout the year. `,
                 ],
       },

@@ -35,11 +35,11 @@ export const typesOfCustomsDutiesSection: LocalTaxDetailSection = {
               <li> Computer Processing Fee </li>
               <li> Quality Inspection Fee (QIF)</li>
                 </ul>`,
-              `  Customs duties ensure that local and foreign business can compete fairly, by ensuring a level playing field (VAT and Excise Duty), encouraging intra-regional trade (Import Duty), ensuring compliance of Income Tax (WHT 5%), funding beneficial projects (IDL, SRL and AUL) and supporting domestic manufacturing industries (Export Duty on Raw Hides and Skins), and by ensuring economic benefit, environmental stewardship, and social equity in the exploitation of mineral resources (Export Tax – Minerals). `,
+                     
                   `<strong> 1) Import Duty</strong>`,
-                             ` Import Duty is a tax paid specifically on imported goods originating from outside of the EAC. The EAC Customs Union ensures a zero (0%) rate of Import Duty on all imports on goods originating from within the EAC. `,
-                             `The EAC Customs Union means that the rates of import duty are agreed in the Common External Tariff (CET). The CET sets Import Duty rates on a product-by-product basis for each HS Code. The CET is available on the <a href=" https://www.rra.gov.rw/fileadmin/user_upload/EAC_CET_2022_version_JULY_23.pdf">  RRA website.</a>`,
-                           ` The Common External Tariff (CET) applies a range of import duty rates across four tariff bands, with rates varying from a minimum of 0% to a maximum of 35%, depending on the type of goods:`,
+                             `Import Duty is a tax paid specifically on imported goods originating from outside of the EAC. The EAC Customs Union ensures a zero (0%) rate of Import Duty on all imports on goods originating from within the EAC.`,
+                             `The EAC Customs Union means that the rates of import duty are agreed in the Common External Tariff (CET). The CET sets Import Duty rates on a product-by-product basis for each HS Code. Read the CET <a href=" https://www.rra.gov.rw/fileadmin/user_upload/EAC_CET_2022_version_JULY_23.pdf"> here:</a>`,
+                           ` The CET applies a range of import duty rates across four tariff bands, with rates varying from a minimum of 0% to a maximum of 35%, depending on the type of goods:`,
                            `<ul>
                               <li>    Capital goods and raw materials = 0%</li>
                               <li>   Intermediate goods = 10%</li>
@@ -63,50 +63,31 @@ export const typesOfCustomsDutiesSection: LocalTaxDetailSection = {
                             `  Handling Fees (HF) = Net Weight (kg) * FRW 10 (FRW 10 per kg)`,
                             ` Net Weight (kg) refers to the weight of the goods in the consignment in kilograms.`,
                  `<strong>  3) Excise Duty </strong>`,
-                                       ` Excise Duty is paid on specific products, regardless of whether they are produced domestically or imported. For more details on the products subject to Excise Duty, the basis and the rates.`,
+                                       ` Excise Duty is paid on specific products, regardless of whether they are produced domestically or imported. For more details about the Excise Duty basis and rate, click  <a href="https://www.rra.gov.rw/fileadmin/user_upload/Law_on_Excise_Duty_May_2025.pdf" target="_blank">here</a>`,
                                        ` Excise Duty = (CIF + Import Duty + HF) * Excise Rate`,
-                                       `In import declarations and assessment notices, Excise Duty is referred to under code ‘E’, for example ‘E01’.`,
                        `<strong>          4) Value Added Tax (VAT) </strong>`,
-                                     `   VAT is paid on the majority of products, regardless of whether they are produced domestically or imported. The normal rate of VAT in Rwanda is 18%. For details on products that are exempted or zero-rated.`,
+                                     `  VAT is paid on the majority of products, regardless of whether they are produced domestically or imported. The normal rate of VAT in Rwanda is 18%. For details on products that are exempted or zero-rated.`,
                                       ` Therefore, the VAT to be paid on imported goods is calculated by:`,
-                                       ` VAT = (CIF + Import Duty + Excise Duty + HF) * VAT rate`,
-                                       `Any VAT previously paid in a foreign country is not offset when calculating the VAT that is to be paid at Customs. This is expected to be refunded at the country of origin.`,
-                                      `  Once VAT has been paid on imports at Customs, this amount can be claimed back in subsequent domestic VAT declarations. See page 222 for the information required when claiming back VAT paid on imports.`,
-                                      ` In import declarations and assessment notices, VAT is referred to under code ‘V’, for example ‘V02’.`,
+                                       `VAT = (CIF + Import Duty + Excise Duty + HF) * VAT rate`,
+                                      ` Once VAT has been paid on imports at Customs, this amount can be claimed back in subsequent domestic VAT declarations. `,
                         `<strong>        5) Withholding Tax of 5% (WHT 5%) </strong>`,
-                                      `  WHT 5% is a tax paid specifically on imported goods. WHT 5% is paid by all taxpayers except for taxpayers with a valid Compliance Certificate (Quitus Fiscal), and persons exempted from income tax.`,
+                                      ` WHT 5% is a tax paid specifically on imported goods. WHT 5% is paid by all taxpayers except for taxpayers with a valid Tax Compliance Certificate (Quitus Fiscal), and persons exempted from income tax.`,
                                        `The WHT 5% to be paid on imported goods is calculated by:`,
                                       `  Withholding Tax of 5% (WHT 5%) = CIF * 5%`,
-                                      ` Once WHT 5% has been paid at Customs, this amount can be claimed back in subsequent domestic Income Tax (PIT or CIT) declarations by the importing taxpayers. This can be claimed back in the annual declarations. `,
+                                      `Once WHT 5% has been paid at Customs, this amount can be claimed back in subsequent domestic Income Tax (PIT or CIT) declarations by the importing taxpayers. This can be claimed back in the annual declarations.`,
                                        ` In import declarations and assessment notices, WHT 5% is referred to under code ‘W’, for example ‘W01’.`,
                        `<strong>  6) Infrastructure Development Levy (IDL) </strong>`,
-                                      `  IDL is a tax paid specifically on imported goods from outside of the EAC. IDL contributes to regional trade-facilitation infrastructure projects. IDL is paid on all imported goods, with the exception of those detailed in Article 5 of Law N°34/2015 of 30/06/2015 establishing the infrastructure development levy on imported goods, including:`,
-                                      `<ul>
-                                        <li>      Goods imported certifying the East African Community Rules of Origin.</li>
-                                        <li>   Goods imported specified in the Fifth Schedule of the East African Customs Management Act.</li>
-                                        <li>     Imported goods exempted from taxes as provided for in East African Community and industrial goods imported in Rwanda entitled to remission.</li>
-                                        <Li>    Reproductive animals and reproductive plants.</li>
-                                        <li>     Pharmaceutical products.</li>
-                                        <li>     Veterinary and phytosanitary products.</li>
-                                        <li>   Medical equipment appearing on the list made by the Minister in charge of health and approved by the Minister in charge of taxes.</li>
-                                        <li>     Veterinary and phytosanitary equipment appearing on the list made by the Minister in charge of agriculture and animal husbandry and approved by the Minister in charge of taxes.</li>
-                                        <li>      Industrial machinery and equipment for energy and water sectors, as well as for investment projects with investment certificate.</li>
-                                        <li>      Organic and inorganic chemicals.</li>
-                                        <li>     Machinery and equipment approved by the Commissioner General.</li>
-                                        </ul>`,
+                                      `IDL is a tax paid specifically on imported goods from outside of the EAC. IDL contributes to regional trade-facilitation infrastructure projects. IDL is paid on all imported goods, with the exception of those detailed in<a href="https://www.minijust.gov.rw/index.php?eID=dumpFile&t=f&f=85968&token=48a3ffc45b43ed0648ab3fcc2293df2c3ac1ff8e" target="_blank"> the article 5 of the law establishing the infrastructure development levy </a> on imported goods.`,
                                        ` The IDL to be paid on imported goods is calculated by:`,
                                        ` Infrastructure Development Levy (IDL) = CIF * 1.5%`,
                           `<strong>      7) Strategic Reserves Levy (SRL) </strong>`,
-                                       ` SRL is a tax paid specifically on imported fuel and petroleum products. SRL funds the purchase and safe maintenance of greater reserves of fuel. The SRL is paid at a specific rate per litre of fuel, calculated by:`,
-                                       ` Strategic Reserves Levy (SRL) = FRW 50 per litre of fuel.`,
+                                       `SRL is a tax paid specifically on imported fuel and petroleum products. SRL funds the purchase and safe maintenance of greater reserves of fuel. The SRL is paid at a specific rate of FRW 50 per litre of fuel.`,
                             `<strong>     8) African Union Levy (AUL)</strong>`,
-                                       `AUL is a tax paid specifically on imported goods. AUL contributes to the financing of African Union activities. AUL is paid on all imported goods, except for those subject to exemptions by the 5th Schedule of the EAC CMA, Duty Remission or VAT.`,
-                                       ` The AUL paid on imported goods is calculated by:`,
-                                       `African Union Levy (AUL) = CIF * 0.2%`,
-                                       `In import declarations and assessment notices, AUL is referred to under code ‘AU’, for example ‘AU0’.`,
+                                       `AUL contributes to the financing of African Union activities. AUL is paid on all imported goods, except for those subject to exemptions by other laws.`,
+                                       ` African Union Levy (AUL) = CIF * 0.2%`,
                            `<strong>    9) Environmental levy</strong>`,
-                                      `  Environmental levy is a tax paid specifically on imported items that are packaged in plastic materials for the management of the resulting waste.`,
-                                     `   Imported items provided for by the law are subjected to a levy of 0.2% to be calculated on their customs value. Items subject to environmental levy on imported items packaged in plastic materials are:`,
+                                      ` Environmental levy is a tax paid specifically on imported items that are packaged in plastic materials for the management of the resulting waste.`,
+                                     `  Imported items provided for by the law are subjected to a levy of 0.2% to be calculated on their customs value. Items subject to environmental levy on imported items packaged in plastic materials are:`,
                                      `<ul>
                                        <li>Water</li>
                                         <li>    All types of juice, energy drinks and carbonated non-alcoholic beverages</li>
@@ -118,9 +99,8 @@ export const typesOfCustomsDutiesSection: LocalTaxDetailSection = {
                                      <li>  All types of soaps</li>
                                     <li>   Toilet papers</li>
                                         </ul>`,
-                                       ` In import declarations and assessment notices, Environmental levy is referred to under code ‘EPL’.`,
                             `<strong>    10) Motor Vehicle Registration Fees (MVF)</strong>`,
-                                      ` MVF are paid specifically on imported motor vehicles. MVF must be paid regardless of the type of vehicxle or the exemptions available to the importing taxpayer.`,
+                                      `MVF are paid specifically on imported motor vehicles. MVF must be paid regardless of the type of vehicle or the exemptions available to the importing taxpayer.`,
                                        ` MVF vary depending upon the engine capacity of the vehicle as measured in cubic centimetres (cc):`,
      {
             type: "table",
@@ -146,17 +126,14 @@ export const typesOfCustomsDutiesSection: LocalTaxDetailSection = {
                  <li>    $76 USD for simple trucks</li>
                   <li>    $152 USD for semi-trailer, and trailer</li>
                 </ul>`,
-               `Road Toll is referred to as ‘FER’ in assessment notices.`,
           `<strong> 12)  Fuel Levy</strong>`,
-                ` Fuel Levy is a tax paid specifically on imported fuel and petroleum products. Fuel Levy contributes to the Road Maintenance Fund (RMF) in Rwanda. The Fuel Levy is paid at a specific rate per litre of fuel. The Fuel Levy to be paid on imported fuel is calculated by:`,
+                ` Fuel Levy is a tax paid specifically on imported fuel and petroleum products. Fuel Levy contributes to the Road Maintenance Fund (RMF) in Rwanda.`,
                  `Fuel Levy = 15% of CIF`,
-                 ` As with the Fuel Levy, Road Toll is referred to as ‘FER’ in import declarations and assessment notices.`,
          `<strong> 13) Export Duty on Raw Hides and Skins</strong>`,
                       `  Export Duty on Raw Hides and Skins is paid on all exports of unprocessed hides and skins to outside of the EAC.  The rate of Export Duty on Raw Hides and Skins is either:`,
                      ` <ul>
-                        <li>          80% of FOB, or $0.52 per Kg, whichever is higher</li>
+                        <li>          80% of FOB, or $0.52 per Kg, whichever is higher.</li>
                         </ul>`,
-                       ` In export declarations and assessment notices, Export Duty on Raw Hides and Skins is referred to as code ‘EX1’.`,
                         
            `<strong>      14) Export Tax – Minerals</strong>`,
                        ` Minerals exported in raw form are subject to an export tax as follows:`,
@@ -168,9 +145,9 @@ export const typesOfCustomsDutiesSection: LocalTaxDetailSection = {
                         <li>    2% of the norm value for the category of energy minerals.</li>
                         <li>    0.5% of the norm value for the category of gold.</li>
                         <ul>`,
-                       `<strong>However, the law provides exemptions on Export Tax – Minerals as follows:</strong>`,
-                       `-          Samples of minerals exported for the purpose of essay, analysis or any other examination are exempted from tax on minerals. A regulation of the competent authority determines the quantity of samples of minerals exempt from the tax on minerals.`,
-                       `-          The processed minerals and imported minerals to be re-exported, except gold, are exempted from tax on minerals at export point.`,
+                       `<strong>Exemptions on Export Tax – Minerals:</strong>`,
+                       `- Samples of minerals exported for the purpose of essay, analysis or any other examination are exempted from tax on minerals. A regulation of the competent authority determines the quantity of samples of minerals exempt from the tax on minerals.`,
+                       `-The processed minerals and imported minerals to be re-exported, except gold, are exempted from tax on minerals at export point.`,
                         
             `<strong>    15) Computer Processing Fee</strong>`,
                       ` The Computer Processing Fee is a fee paid for every import or export declaration that is submitted.`,
@@ -179,11 +156,11 @@ export const typesOfCustomsDutiesSection: LocalTaxDetailSection = {
                        ` -          FRW 500 per simplified declaration`,
                      `   Computer Processing Fee is listed as a ‘global fee’ in import/export declarations and assessment notices.`,
               `<strong>   16) Quality Inspection Fees (QIF) </strong>`,
-                      `  Quality Inspection Fees (QIF) are fees paid on specific imported products. Rwanda Inspectorate, Competition and Consumer Protection Authority (RICA), and Rwanda Food and Drugs Authority (Rwanda FDA) are institutions which both designates which products are required to be inspected and carry out the inspections. RRA collects QIF on behalf of related regulatory agencies mentioned above. The QIF to be paid on imported goods is calculated by:`,
-                       `Quality Inspection Fees (QIF) = FOB * 0.2%`,
-                       ` In import declarations and assessment notices, QIF are referred to under code ‘QIF’.`,
+                      `Quality Inspection Fees (QIF) are fees paid on specific imported products. Rwanda Inspectorate, Competition and Consumer Protection Authority (RICA), and Rwanda Food and Drugs Authority (Rwanda FDA) are institutions which both designate which products are required to be inspected and carry out the inspections. RRA collects QIF on behalf of related regulatory agencies mentioned above.`,
+                       `The QIF to be paid on imported goods is calculated by:`,
+                        `Quality Inspection Fees (QIF) = FOB * 0.2%`,
                `<strong>  17) Warehousing Fees </strong>`,
-                      `  Warehousing Fees are paid when storing consignments in warehouses. It is important to note that these are paid directly to the warehouse owner and not to RRA. Rates may vary according to the warehouse, the size and weight of the consignment and how long it has been stored for.`,
+                      `Warehousing Fees are paid when storing consignments in warehouses. It is important to note that these are paid directly to the warehouse owner and not to RRA. Rates may vary according to the warehouse, the size and weight of the consignment and how long it has been stored for.`,
                  `<blockquote>
                       <strong>Example : </strong>
                    <p>  Rukundo is importing a consignment of sports shoes packed in plastic materials from the United Kingdom. The HS Code is 6404.11.00 ‘Sports footwear…’. The net weight of the consignment is 75kg. The CIF value of the consignment is:</p>
